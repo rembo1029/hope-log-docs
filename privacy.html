@@ -1,87 +1,43 @@
-
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hope Log — Privacy Policy</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            max-width: 800px;
-            margin: 50px auto;
-            padding: 0 20px;
-            line-height: 1.7;
-            color: #222;
-            background: #f7f7f7;
-        }
-        main {
-            background: white;
-            padding: 32px;
-            border-radius: 12px;
-        }
-        a { color: #5865F2; }
-        h1, h2 { line-height: 1.3; }
-    </style>
-</head>
-<body>
-<main>
-    <h1>Hope Log — Privacy Policy</h1>
-    <p><strong>Effective date:</strong> December 5, 2026</p>
-
-    <p>This Privacy Policy explains how Hope Log, a Discord bot for roleplay community management, processes and stores information when users interact with it.</p>
-
-    <h2>1. Information We Process</h2>
-    <p>Depending on how you use the bot, Hope Log may process and store the following information:</p>
-    <ul>
-        <li><strong>Discord information:</strong> Discord user IDs, server IDs, and channel IDs needed for bot functionality.</li>
-        <li><strong>Character information:</strong> Character names, ages, classes, descriptions, biographies, appearance details, and image URLs.</li>
-        <li><strong>Game information:</strong> NPC profiles, items, inventories, runes, devices, battle participants, and battle logs.</li>
-        <li><strong>Economy information:</strong> Virtual balances and transaction history maintained for roleplay purposes.</li>
-        <li><strong>Administrative records:</strong> Requests, approvals, changes, and audit logs related to bot operations.</li>
-    </ul>
-
-    <h2>2. How Information Is Used</h2>
-    <p>Information is used only to provide and maintain Hope Log's features, including:</p>
-    <ul>
-        <li>Managing character and NPC profiles.</li>
-        <li>Managing roleplay items, runes, and devices.</li>
-        <li>Recording battles and related events.</li>
-        <li>Maintaining virtual balances and transaction records.</li>
-        <li>Processing administrative requests and maintaining activity logs.</li>
-        <li>Configuring the bot for individual Discord servers.</li>
-    </ul>
-
-    <h2>3. Data Storage</h2>
-    <p>Hope Log is currently operated from the operator's own computer. Its application database is stored locally on that computer rather than on a separate third-party hosting service.</p>
-    <p>The operator may create local backups for maintenance and recovery purposes. Access to the local database and backups is controlled by the operator.</p>
-
-    <h2>4. Discord and Third-Party Services</h2>
-    <p>Hope Log operates through Discord. When you interact with the bot, relevant information is transmitted through Discord's platform and API. Discord processes information under its own Terms of Service and Privacy Policy.</p>
-    <p>Hope Log does not claim to control how Discord processes information on its platform. Please review <a href="https://discord.com/privacy" target="_blank" rel="noopener noreferrer">Discord's Privacy Policy</a> for more information.</p>
-
-    <h2>5. Data Sharing</h2>
-    <p>Hope Log does not sell personal information. Information is not intentionally shared with unrelated third parties by the bot operator.</p>
-    <p>Some game information may be visible to members of a Discord server through the bot's commands and features. Administrative information and private records are intended to be accessible only to authorized administrators.</p>
-
-    <h2>6. Data Retention and Deletion</h2>
-    <p>Information is retained in the local database while it is needed for the bot's functionality and record keeping. Certain records may remain in archives or logs after a profile or game object is removed.</p>
-    <p>Users may contact the bot operator to request information about their stored data or request its deletion. Some records may be retained where necessary for administration, security, or preservation of game history.</p>
-
-    <h2>7. Security</h2>
-    <p>The operator takes reasonable steps to restrict access to the local database and bot credentials. However, no storage or transmission method can be guaranteed to be completely secure.</p>
-
-    <h2>8. Children's Privacy</h2>
-    <p>Hope Log is not intended to knowingly collect personal information from children in violation of applicable laws or Discord's minimum age requirements.</p>
-
-    <h2>9. Changes to This Policy</h2>
-    <p>This Privacy Policy may be updated when the bot's features or data practices change. The latest version will be published on this page.</p>
-
-    <h2>10. Contact</h2>
-    <p>For privacy-related questions or requests, contact:</p>
-    <p><a href="mailto:dimalisovskij@gmail.com">dimalisovskij@gmail.com</a></p>
-
-    <p><a href="index.html">Back to Hope Log legal information</a></p>
-</main>
-</body>
-</html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hope Log — Политика конфиденциальности / Privacy Policy</title>
+<style>body{font:1rem/1.65 Arial,sans-serif;background:#f7f7f7;color:#222;margin:0;overflow-wrap:anywhere}main{max-width:760px;margin:4vh auto;background:white;padding:clamp(18px,4vw,36px);border-radius:12px}a,summary{color:#3547bf}summary{cursor:pointer;font-weight:bold}h1,h2{line-height:1.3}h1{font-size:1.65rem}h2{font-size:1.25rem}details[open],nav{border-bottom:1px solid #ddd}</style></head>
+<body><main><h1>Hope Log — Политика конфиденциальности</h1>
+<p>Обновлено / Last updated <time datetime="2026-12-25">25.12.2026</time></p>
+<details lang="en"><summary>English — Privacy Policy</summary>
+<h2>What Hope Log collects</h2>
+<p>The bot and its HopeOS Activity use your Discord ID to assign characters, issue activation and password reset codes, and deliver notifications. Discord also sends command options and information about who ran a command and where.</p>
+<p>HopeOS saves character names and IDs, balances, purchases, inventory, devices, runes, notes and phone settings to preserve progress. It stores a salted hash of the game password for sign-in. It never needs your Discord password.</p>
+<h2>Who can see messages</h2>
+<p>The messenger stores nicknames, colours, blocks, message text, participants, timestamps and read status. Players can look up a character by exact nickname. Blocking stops messaging and keeps the conversation history.</p>
+<p>In the app, conversations are visible to their participants. Messages and notes are stored as readable text. The operator and anyone with access to the database or its backups can read them. Keep sensitive information out of HopeOS.</p>
+<p>HopeOS temporarily tracks whether the unlocked phone is visible to avoid duplicate alerts. Discord direct notifications include the character name and sender nickname but omit message text. Use /уведомления to disable alerts for all your characters.</p>
+<h2>Storage and service providers</h2>
+<p>Cybrancee hosts the bot and SQLite database. Daily backups are scheduled for recovery. The operator may retain local migration copies. Preview mode may save data in browser storage.</p>
+<p>Discord handles commands, launches HopeOS and delivers notifications. Cloudflare routes web requests for hopeos.gendra.party through a tunnel to the server. Providers may process network information and request content to operate and secure the service. The operator does not sell personal data.</p>
+<h2>Retention and deletion</h2>
+<p>Codes last up to 10 minutes and sessions up to 24 hours. Restarting the bot invalidates both. Game records and chats are kept while needed for gameplay and messaging. There is no automatic inactivity expiry.</p>
+<p>When the operator deletes an active phone, its profile, belongings, nickname, blocks and messages disappear from the live database for both sides of each conversation. Other characters, Discord notification preferences and legacy profiles may remain separately. Backups may retain records until replaced or deleted.</p>
+<h2>How to access, correct or delete data</h2>
+<p>Email <a href="mailto:dimalisovodskij@gmail.com">dimalisovodskij@gmail.com</a> with your Discord ID, character name and request. Specify if you want all linked records deleted. The operator may ask you to confirm ownership through Discord. Never send passwords, tokens or codes. Verified requests are handled without undue delay, subject to mandatory legal requirements.</p>
+</details>
+<h2>Какие данные получает Hope Log</h2>
+<p>Бот и приложение HopeOS используют ваш Discord ID, чтобы закрепить за вами персонажей, выдавать коды активации и сброса пароля и отправлять уведомления. При обработке команд бот также получает от Discord параметры команды и сведения о том, кто и где её вызвал.</p>
+<p>Для сохранения прогресса HopeOS записывает имя и идентификатор персонажа, баланс, покупки, инвентарь, устройства, руны, заметки и настройки телефона. Для входа хранится хеш игрового пароля с индивидуальной случайной солью. Пароль от Discord не требуется.</p>
+<h2>Кто видит переписку</h2>
+<p>«ДостаньКореша» хранит ник, цвет ника, блокировки, текст сообщений, участников, время отправки и отметки о прочтении. Другие игроки могут найти персонажа по точному нику. Блокировка останавливает обмен сообщениями и сохраняет историю диалога.</p>
+<p>В интерфейсе переписка доступна собеседникам. Тексты сообщений и заметки хранятся в базе в открытом виде. Владелец приложения и лица с доступом к базе или её копиям могут их прочитать. Не отправляйте через HopeOS конфиденциальные сведения.</p>
+<p>Чтобы не дублировать уведомления, приложение временно отмечает, открыт ли разблокированный телефон. Личное уведомление в Discord содержит имя персонажа и ник отправителя без текста сообщения. Отключить такие уведомления для всех своих персонажей можно командой /уведомления.</p>
+<h2>Где хранятся данные</h2>
+<p>Бот и база SQLite работают на хостинге Cybrancee. Настроено ежедневное резервное копирование для восстановления после сбоев. У владельца могут оставаться локальные копии после переноса. В режиме предпросмотра данные могут сохраняться в локальном хранилище браузера.</p>
+<p>Discord обеспечивает работу команд, запуск HopeOS и доставку уведомлений. Cloudflare передаёт веб-запросы к hopeos.gendra.party на сервер через туннель. При этом поставщики услуг могут обрабатывать сетевые данные и содержимое запросов для работы и защиты сервиса. Владелец Hope Log не продаёт персональные данные.</p>
+<h2>Сроки хранения и удаление</h2>
+<p>Код действует до 10 минут, сеанс — до 24 часов. Перезапуск бота завершает сеансы и аннулирует коды. Игровые записи и переписка сохраняются, пока нужны для работы персонажа и общения. Автоматического удаления по сроку неактивности нет.</p>
+<p>При удалении активного телефона владелец приложения удаляет из рабочей базы профиль, вещи, ник, блокировки и сообщения этого персонажа у обоих собеседников. Другие персонажи, настройки уведомлений Discord и старые профили могут сохраняться отдельно. Записи могут оставаться в резервных копиях до их замены или удаления.</p>
+<h2>Как получить, исправить или удалить данные</h2>
+<p>Напишите на <a href="mailto:dimalisovodskij@gmail.com">dimalisovodskij@gmail.com</a>. Укажите свой Discord ID, имя персонажа и желаемое действие. Если хотите удалить все связанные записи, укажите это отдельно. Для подтверждения владения может потребоваться ответ с вашего аккаунта Discord. Не присылайте пароли, токены и коды. После проверки владелец обработает запрос без неоправданной задержки с учётом обязательных требований закона.</p>
+<p><a href="https://discord.com/privacy">Discord</a> · <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a> · <a href="https://cybrancee.com/">Cybrancee</a></p>
+<nav><ul><li><a href="terms.html">Условия использования / <span lang="en">Terms of Service</span></a></li>
+<li><a href="index.html">Документы / <span lang="en">Legal information</span></a></li></ul></nav>
+<p>Поддержка / Contact · <a href="mailto:dimalisovodskij@gmail.com">dimalisovodskij@gmail.com</a></p>
+</main></body></html>
